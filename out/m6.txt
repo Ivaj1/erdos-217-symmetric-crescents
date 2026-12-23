@@ -1,0 +1,33 @@
+4 vectors: job 0/372
+4 vectors: job 50/372
+4 vectors: job 100/372
+4 vectors: job 150/372
+4 vectors: job 200/372
+4 vectors: job 250/372
+4 vectors: job 300/372
+4 vectors: job 350/372
+4 vectors, at most 9 colours: 4278421 patterns; 61666 oriented patterns kept (up to equivalence)
+  1 free parameters: 19670 patterns pass the linear step, 124192 oriented patterns, 124192 simplices tested, 2 kept
+  2 free parameters: 243077 patterns pass the linear step, 1578748 oriented patterns, 1683267 simplices tested, 498 kept
+  3 free parameters: 539783 patterns pass the linear step, 3561356 oriented patterns, 44272234 simplices tested, 72154 kept
+  4 free parameters: 4314 patterns pass the linear step, 30600 oriented patterns, 7379458 simplices tested, 12519 kept
+5 vectors: 0/61666
+5 vectors: 5000/61666
+5 vectors: 10000/61666
+5 vectors: 15000/61666
+5 vectors: 20000/61666
+5 vectors: 25000/61666
+5 vectors: 30000/61666
+5 vectors: 35000/61666
+5 vectors: 40000/61666
+5 vectors: 45000/61666
+5 vectors: 50000/61666
+5 vectors: 55000/61666
+5 vectors: 60000/61666
+5 vectors, at most 10 colours: 1223668 pieces, 4661276 partial and 66425 complete patterns examined, 1555 kept
+6 vectors: 0/1555
+6 vectors, at most 11 colours: 11384 pieces, 44457 partial and 0 complete patterns examined, 0 kept
+
+real	1m32.510s
+user	0m0.000s
+sys	0m0.031s

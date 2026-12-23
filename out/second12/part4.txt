@@ -1,0 +1,4 @@
+start: 7761 patterns on 4 vectors
+m=6 level 5 vectors: dfs nodes 136800187 (done at t=409.2s), canonical candidates 195291, pieces 30058421, kept 248 (kept by limit 50, by overflow 195)  t=426.0s
+m=6 level 6 vectors: dfs nodes 2042154 (done at t=428.4s), canonical candidates 0, pieces 0, kept 0 (kept by limit 0, by overflow 0)  t=428.4s
+final: 0 patterns on 6 vectors kept; time 428.4s

@@ -1,0 +1,10 @@
+4 vectors, at most 7 colours: 62946 patterns; 7 oriented patterns kept (up to equivalence)
+  1 free parameters: 2009 patterns pass the linear step, 13016 oriented patterns, 13016 simplices tested, 0 kept
+  2 free parameters: 348 patterns pass the linear step, 2480 oriented patterns, 3198 simplices tested, 12 kept
+KEPT 7 [(0, 1, 0, 0), (0, 2, 1, 4), (0, 3, 4, 5), (1, 2, 0, 5), (1, 3, 6, 1), (2, 3, 4, 2)]
+KEPT 7 [(0, 1, 0, 0), (0, 2, 1, 4), (0, 3, 4, 5), (1, 2, 4, 5), (1, 3, 1, 6), (2, 3, 0, 2)]
+KEPT 7 [(0, 1, 0, 0), (0, 2, 4, 5), (0, 3, 1, 4), (1, 2, 0, 1), (1, 3, 6, 5), (2, 3, 4, 2)]
+KEPT 7 [(0, 1, 0, 0), (0, 2, 4, 5), (0, 3, 1, 4), (1, 2, 1, 4), (1, 3, 6, 5), (2, 3, 0, 2)]
+KEPT 7 [(0, 1, 0, 4), (0, 2, 4, 5), (0, 3, 1, 1), (1, 2, 4, 1), (1, 3, 2, 5), (2, 3, 0, 6)]
+KEPT 7 [(0, 1, 0, 4), (0, 2, 4, 5), (0, 3, 1, 2), (1, 2, 4, 1), (1, 3, 6, 5), (2, 3, 2, 2)]
+KEPT 7 [(0, 1, 0, 4), (0, 2, 4, 5), (0, 3, 1, 5), (1, 2, 6, 0), (1, 3, 1, 1), (2, 3, 2, 5)]

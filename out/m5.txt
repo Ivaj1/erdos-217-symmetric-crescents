@@ -1,0 +1,5 @@
+4 vectors, at most 8 colours: 2258710 patterns; 1822 oriented patterns kept (up to equivalence)
+  1 free parameters: 18106 patterns pass the linear step, 114656 oriented patterns, 114656 simplices tested, 2 kept
+  2 free parameters: 205724 patterns pass the linear step, 1339276 oriented patterns, 1431560 simplices tested, 398 kept
+  3 free parameters: 6548 patterns pass the linear step, 45628 oriented patterns, 742065 simplices tested, 1933 kept
+5 vectors, at most 9 colours: 8109 pieces, 34797 partial and 2 complete patterns examined, 0 kept

@@ -1,0 +1,37 @@
+n=4, half ((0, 1), (2, -3)): 4 points, 3 distances, multiplicities [1, 2, 3], collinear triples 0, concyclic quadruples 0
+     multiplicity 1: squared distance 28 + (0)*sqrt(33)
+     multiplicity 2: squared distance 12 + (0)*sqrt(33)
+     multiplicity 3: squared distance 4 + (0)*sqrt(33)
+n=6, half ((0, 1), (2, -1), (2, 3)): 6 points, 5 distances, multiplicities [1, 2, 3, 4, 5], collinear triples 0, concyclic quadruples 0
+     multiplicity 1: squared distance 76 + (0)*sqrt(33)
+     multiplicity 2: squared distance 16 + (0)*sqrt(33)
+     multiplicity 3: squared distance 12 + (0)*sqrt(33)
+     multiplicity 4: squared distance 28 + (0)*sqrt(33)
+     multiplicity 5: squared distance 4 + (0)*sqrt(33)
+n=8, sqrt(33) -> 1*sqrt(33): 8 points, 7 distances, multiplicities [1, 2, 3, 4, 5, 6, 7], collinear triples 0, concyclic quadruples 0
+     multiplicity 1: squared distance 8 + (1/3)*sqrt(33)
+     multiplicity 2: squared distance 4 + (1/3)*sqrt(33)
+     multiplicity 3: squared distance 5 + (0)*sqrt(33)
+     multiplicity 4: squared distance 3/2 + (-1/6)*sqrt(33)
+     multiplicity 5: squared distance 3 + (0)*sqrt(33)
+     multiplicity 6: squared distance 3/2 + (1/6)*sqrt(33)
+     multiplicity 7: squared distance 1 + (0)*sqrt(33)
+n=8, sqrt(33) -> -1*sqrt(33): 8 points, 7 distances, multiplicities [1, 2, 3, 4, 5, 6, 7], collinear triples 0, concyclic quadruples 0
+     multiplicity 1: squared distance 8 + (-1/3)*sqrt(33)
+     multiplicity 2: squared distance 4 + (-1/3)*sqrt(33)
+     multiplicity 3: squared distance 5 + (0)*sqrt(33)
+     multiplicity 4: squared distance 3/2 + (1/6)*sqrt(33)
+     multiplicity 5: squared distance 3 + (0)*sqrt(33)
+     multiplicity 6: squared distance 3/2 + (-1/6)*sqrt(33)
+     multiplicity 7: squared distance 1 + (0)*sqrt(33)
+all examples are crescent configurations: True
+10 points: 10 points, 9 distances, multiplicities [1, 1, 2, 2, 7, 7, 8, 8, 9], collinear triples 0, concyclic quadruples 0
+     multiplicity 1: squared distance 8 + (1/3)*sqrt(33)
+     multiplicity 1: squared distance 8 + (-1/3)*sqrt(33)
+     multiplicity 2: squared distance 4 + (-1/3)*sqrt(33)
+     multiplicity 2: squared distance 4 + (1/3)*sqrt(33)
+     multiplicity 7: squared distance 1 + (0)*sqrt(33)
+     multiplicity 7: squared distance 5 + (0)*sqrt(33)
+     multiplicity 8: squared distance 3/2 + (-1/6)*sqrt(33)
+     multiplicity 8: squared distance 3/2 + (1/6)*sqrt(33)
+     multiplicity 9: squared distance 3 + (0)*sqrt(33)
